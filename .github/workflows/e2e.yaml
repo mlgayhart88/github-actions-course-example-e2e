@@ -1,7 +1,7 @@
 name: E2E tests
 
 on:
-  workflow_dipatch:
+  workflow_dispatch:
 
 jobs:
   e3e-tests:
