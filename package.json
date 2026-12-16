@@ -4,7 +4,8 @@
   "description": "This is for GH actions training",
   "main": "index.js",
   "scripts": {
-    "test": "cypress run --browser chrome"
+    // "test": "cypress run --browser chrome"
+    "test:e2e": "cypress run"
   },
   "repository": {
     "type": "git",
